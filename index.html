@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>LojadoNeni</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>LojadoNeni</h1>
+  <button onclick="toggleCarrinho()">
+    Carrinho (<span id="contador">0</span>)
+  </button>
+</header>
+
+<main id="produtos"></main>
+
+<aside id="carrinho">
+  <h2>Carrinho</h2>
+  <ul id="lista"></ul>
+  <p>Total: R$ <span id="total">0</span></p>
+</aside>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+</body>
+</html>
