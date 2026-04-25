@@ -2,29 +2,39 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>LojadoNeni</title>
-
-  <!-- CSS -->
+  <title>Lisa</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header>
-  <h1>LojadoNeni</h1>
-  <button onclick="toggleCarrinho()">
-    Carrinho (<span id="contador">0</span>)
-  </button>
+  <h1>CLubexxx</h1>
+
+  <div class="header-direita">
+    <input type="text" id="busca" placeholder="Buscar produto...">
+
+    <button onclick="toggleCarrinho()" class="btn-carrinho">
+      🛒 <span id="contador">0</span>
+    </button>
+  </div>
 </header>
 
 <main id="produtos"></main>
 
 <aside id="carrinho">
-  <h2>Carrinho</h2>
+  <div class="topo">
+    <h2>Carrinho</h2>
+    <button onclick="toggleCarrinho()">✖</button>
+  </div>
+
   <ul id="lista"></ul>
-  <p>Total: R$ <span id="total">0</span></p>
+
+  <div class="resumo">
+    <p>Total: R$ <span id="total">0</span></p>
+    <button class="finalizar" onclick="finalizarCompra()">Finalizar Compra</button>
+  </div>
 </aside>
 
-<!-- JS -->
 <script src="js/script.js"></script>
 </body>
 </html>
